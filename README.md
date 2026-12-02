@@ -1,8 +1,8 @@
 # Pepperboot
 
-Pepperboot is a boot-time system framework designed to ensure that administrative software starts extremely early in the Windows boot process and remains reliably active with high privilege throughout system operation.
+Pepperboot is a boot time system framework designed to ensure that administrative software starts extremely early in the (mainly Windows) boot process and remains reliably active with high privilege throughout system operation.
 
-It is intended to combine a boot-start kernel driver and SYSTEM-level service layer to enforce early execution and resistance to interruption.
+It is intended to combine a boot start kernel driver and SYSTEM level service layer to enforce early execution and resistance to interruption.
 
 ---
 
