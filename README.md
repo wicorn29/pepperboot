@@ -8,7 +8,7 @@ It is intended to combine a boot start kernel driver and SYSTEM level service la
 
 ## What Pepperboot does (functionally)
 
-At a practical level, Pepperboot spawns a proccess really early in the windows boot proccess and ensures it keeps running.
+At a practical level, Pepperboot spawns a proccess really early in the boot proccess and ensures it keeps running.
 
 ---
 
